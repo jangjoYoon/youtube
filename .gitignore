@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+output_assets/
+새 폴더/
